@@ -51,10 +51,13 @@ visite, la langue suit celle du navigateur.
 
   Les classes `plate--a` … `plate--e` définissent la place dans la grille.
 
-## Avant la mise en ligne
+## Mise en ligne
 
-- `og:image` pointe pour l'instant vers un chemin relatif. Les réseaux sociaux
-  attendent une URL absolue : remplacer par `https://votre-domaine/assets/img/og-image.jpg`
-  une fois le domaine connu.
+Le site est déployé sur Vercel (projet `alex-collot`, équipe `lce1`) depuis la
+branche `main` du dépôt GitHub : https://alex-collot.vercel.app
+Chaque `git push` sur `main` déclenche un nouveau déploiement de production.
+
+- `og:url` et `og:image` pointent vers `alex-collot.vercel.app`. En cas de
+  branchement d'un domaine personnalisé, mettre ces deux balises à jour.
 - Les polices (Cormorant Garamond, DM Sans) sont chargées depuis Google Fonts.
   Pour un site totalement autonome, les héberger dans `assets/fonts/`.
