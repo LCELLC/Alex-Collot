@@ -1,523 +1,651 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Alexandre Collot — Executive Chef</title>
+<title>Alexandre Collot — Chef exécutif &amp; chef privé | Côte d'Azur · International</title>
+<meta name="description" content="Alexandre Collot, chef exécutif et chef privé. 25 ans de cuisine d'exception entre la France, la Suisse, l'Angleterre, la Thaïlande et les États-Unis. Dîners privés, villas et yachts, direction de cuisine, création de concept.">
+<meta name="author" content="Alexandre Collot">
+<meta name="theme-color" content="#0b0b0a">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Alexandre Collot — Chef exécutif &amp; chef privé">
+<meta property="og:description" content="25 ans de cuisine d'exception. Dîners privés, villas et yachts, direction de cuisine, création de concept. Côte d'Azur et international.">
+<meta property="og:image" content="assets/img/og-image.jpg">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230b0b0a'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' fill='%23b8975a' text-anchor='middle'%3EAC%3C/text%3E%3C/svg%3E">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
-<style>
-  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-  :root {
-    --black: #0a0a0a;
-    --white: #fafaf8;
-    --cream: #f4f1eb;
-    --gold: #b8975a;
-    --gold-light: #d4b07a;
-    --gray: #8a8a85;
-    --gray-light: #e8e5de;
-    --serif: 'Cormorant Garamond', Georgia, serif;
-    --sans: 'DM Sans', sans-serif;
-  }
-  html { scroll-behavior: smooth; }
-  body {
-    background: var(--white);
-    color: var(--black);
-    font-family: var(--sans);
-    font-weight: 300;
-    line-height: 1.6;
-    overflow-x: hidden;
-  }
-
-  /* NAV */
-  nav {
-    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
-    display: flex; justify-content: space-between; align-items: center;
-    padding: 1.5rem 5vw;
-    background: rgba(250,250,248,0.92);
-    backdrop-filter: blur(12px);
-    border-bottom: 1px solid transparent;
-    transition: border-color 0.3s;
-  }
-  nav.scrolled { border-bottom-color: var(--gray-light); }
-  .nav-logo {
-    font-family: var(--serif); font-size: 1.1rem; font-weight: 400;
-    letter-spacing: 0.05em; color: var(--black); text-decoration: none;
-  }
-  .nav-links { display: flex; gap: 2.5rem; list-style: none; }
-  .nav-links a {
-    font-size: 0.78rem; letter-spacing: 0.12em; text-transform: uppercase;
-    color: var(--gray); text-decoration: none; transition: color 0.2s;
-  }
-  .nav-links a:hover { color: var(--black); }
-
-  /* HERO */
-  .hero {
-    min-height: 100vh; display: grid;
-    grid-template-columns: 1fr 1fr;
-    align-items: center; padding: 0 5vw; gap: 4rem;
-  }
-  .hero-text { padding-top: 6rem; }
-  .hero-eyebrow {
-    font-size: 0.72rem; letter-spacing: 0.2em; text-transform: uppercase;
-    color: var(--gold); margin-bottom: 1.5rem;
-    display: flex; align-items: center; gap: 0.75rem;
-  }
-  .hero-eyebrow::before {
-    content: ''; display: block; width: 2rem; height: 1px; background: var(--gold);
-  }
-  h1 {
-    font-family: var(--serif); font-size: clamp(3.5rem, 6vw, 5.5rem);
-    font-weight: 300; line-height: 1.05; letter-spacing: -0.01em; margin-bottom: 1rem;
-  }
-  h1 em { font-style: italic; color: var(--gold); }
-  .hero-subtitle {
-    font-size: 0.95rem; color: var(--gray); max-width: 38ch;
-    margin-bottom: 2.5rem; line-height: 1.8;
-  }
-  .hero-cta {
-    display: inline-flex; align-items: center; gap: 0.75rem;
-    background: var(--black); color: var(--white);
-    padding: 0.9rem 2rem; font-size: 0.78rem; letter-spacing: 0.1em;
-    text-transform: uppercase; text-decoration: none;
-    transition: background 0.2s, gap 0.2s; font-family: var(--sans);
-  }
-  .hero-cta:hover { background: var(--gold); gap: 1.2rem; }
-  .hero-visual {
-    position: relative; display: flex;
-    justify-content: flex-end; align-items: center; padding-top: 6rem;
-  }
-  .hero-card {
-    width: 380px; aspect-ratio: 3/4;
-    background: var(--cream); position: relative; overflow: hidden;
-  }
-  .hero-card-inner {
-    position: absolute; inset: 0; display: flex;
-    flex-direction: column; justify-content: flex-end; padding: 2rem;
-    background: linear-gradient(to top, rgba(10,10,10,0.65) 0%, transparent 60%);
-  }
-  .chef-initials {
-    position: absolute; top: 50%; left: 50%;
-    transform: translate(-50%, -60%);
-    font-family: var(--serif); font-size: 8rem; font-weight: 300;
-    color: rgba(184,151,90,0.15); letter-spacing: 0.05em; user-select: none;
-  }
-  .hero-card-label {
-    font-size: 0.7rem; letter-spacing: 0.15em;
-    text-transform: uppercase; color: var(--gold-light); margin-bottom: 0.4rem;
-  }
-  .hero-card-name { font-family: var(--serif); font-size: 1.6rem; font-weight: 300; color: var(--white); }
-  .stat-bar {
-    position: absolute; right: -3rem; top: 50%;
-    transform: translateY(-50%);
-    display: flex; flex-direction: column; gap: 1rem;
-  }
-  .stat-item {
-    background: var(--white); border: 1px solid var(--gray-light);
-    padding: 1rem 1.25rem; text-align: center; min-width: 90px;
-  }
-  .stat-number {
-    font-family: var(--serif); font-size: 1.8rem; font-weight: 300;
-    color: var(--black); line-height: 1; display: block;
-  }
-  .stat-label {
-    font-size: 0.65rem; letter-spacing: 0.1em; text-transform: uppercase;
-    color: var(--gray); display: block; margin-top: 0.3rem;
-  }
-
-  /* SECTIONS */
-  section { padding: 6rem 5vw; }
-  .section-label {
-    font-size: 0.68rem; letter-spacing: 0.2em; text-transform: uppercase;
-    color: var(--gold); display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1rem;
-  }
-  .section-label::before { content: ''; display: block; width: 1.5rem; height: 1px; background: var(--gold); }
-  h2 {
-    font-family: var(--serif); font-size: clamp(2rem, 4vw, 3rem);
-    font-weight: 300; line-height: 1.15; margin-bottom: 1rem;
-  }
-  h2 em { font-style: italic; color: var(--gold); }
-
-  /* ABOUT */
-  .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6rem; align-items: start; margin-top: 4rem; }
-  .about-text p { font-size: 1rem; line-height: 1.9; color: #333; margin-bottom: 1.2rem; }
-  .about-skills { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
-  .skill-card {
-    border: 1px solid var(--gray-light); padding: 1.25rem;
-    transition: border-color 0.2s, transform 0.2s;
-  }
-  .skill-card:hover { border-color: var(--gold); transform: translateY(-2px); }
-  .skill-icon { font-size: 1.4rem; margin-bottom: 0.6rem; }
-  .skill-title { font-size: 0.8rem; font-weight: 500; letter-spacing: 0.05em; color: var(--black); margin-bottom: 0.3rem; }
-  .skill-desc { font-size: 0.75rem; color: var(--gray); line-height: 1.5; }
-
-  /* EXPERIENCE */
-  .experience { background: var(--black); color: var(--white); }
-  .experience .section-label { color: var(--gold); }
-  .experience .section-label::before { background: var(--gold); }
-  .experience h2 { color: var(--white); }
-  .experience h2 em { color: var(--gold); }
-  .timeline { margin-top: 4rem; position: relative; }
-  .timeline::before {
-    content: ''; position: absolute; left: 0; top: 0; bottom: 0;
-    width: 1px; background: rgba(255,255,255,0.1);
-  }
-  .timeline-item {
-    display: grid; grid-template-columns: 180px 1fr;
-    gap: 3rem; padding: 2.5rem 0 2.5rem 2rem;
-    border-bottom: 1px solid rgba(255,255,255,0.06); position: relative;
-  }
-  .timeline-item::before {
-    content: ''; position: absolute; left: -4px; top: 3rem;
-    width: 8px; height: 8px; border-radius: 50%; background: var(--gold);
-  }
-  .timeline-item:last-child { border-bottom: none; }
-  .timeline-period { font-size: 0.75rem; letter-spacing: 0.08em; color: var(--gold); padding-top: 0.2rem; }
-  .timeline-role { font-family: var(--serif); font-size: 1.3rem; font-weight: 300; color: var(--white); margin-bottom: 0.3rem; }
-  .timeline-company { font-size: 0.8rem; color: rgba(255,255,255,0.5); letter-spacing: 0.05em; margin-bottom: 0.75rem; }
-  .timeline-desc { font-size: 0.85rem; color: rgba(255,255,255,0.55); line-height: 1.7; max-width: 55ch; }
-
-  /* EXPERTISE */
-  .expertise-grid {
-    display: grid; grid-template-columns: repeat(3,1fr);
-    gap: 1.5px; background: var(--gray-light); margin-top: 4rem;
-  }
-  .expertise-item { background: var(--white); padding: 2.5rem 2rem; transition: background 0.2s; }
-  .expertise-item:hover { background: var(--cream); }
-  .expertise-num { font-family: var(--serif); font-size: 2.5rem; font-weight: 300; color: var(--gold); opacity: 0.5; line-height: 1; margin-bottom: 1rem; }
-  .expertise-title { font-size: 0.85rem; font-weight: 500; letter-spacing: 0.05em; color: var(--black); margin-bottom: 0.6rem; }
-  .expertise-text { font-size: 0.82rem; color: var(--gray); line-height: 1.7; }
-
-  /* META */
-  .meta-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; margin-top: 4rem; }
-  .meta-block h3 { font-family: var(--serif); font-size: 1.4rem; font-weight: 300; margin-bottom: 1.5rem; padding-bottom: 0.75rem; border-bottom: 1px solid var(--gray-light); }
-  .meta-item {
-    display: flex; justify-content: space-between; align-items: center;
-    padding: 0.75rem 0; border-bottom: 1px solid var(--gray-light); font-size: 0.88rem;
-  }
-  .meta-item-name { color: var(--black); }
-  .meta-item-detail { color: var(--gray); font-size: 0.78rem; }
-  .lang-bar { display: flex; gap: 3px; align-items: center; }
-  .lang-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--gray-light); }
-  .lang-dot.active { background: var(--gold); }
-
-  /* CTA */
-  .cta-section { background: var(--cream); text-align: center; }
-  .cta-section h2 { margin-bottom: 0.75rem; }
-  .cta-sub { font-size: 0.95rem; color: var(--gray); max-width: 45ch; margin: 0 auto 2.5rem; }
-  .cta-buttons { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
-  .btn-primary {
-    display: inline-flex; align-items: center; gap: 0.5rem;
-    background: var(--black); color: var(--white);
-    padding: 0.9rem 2rem; font-size: 0.78rem; letter-spacing: 0.1em;
-    text-transform: uppercase; text-decoration: none;
-    transition: background 0.2s; font-family: var(--sans); font-weight: 400; border: none; cursor: pointer;
-  }
-  .btn-primary:hover { background: var(--gold); }
-  .btn-secondary {
-    display: inline-flex; align-items: center; gap: 0.5rem;
-    background: transparent; color: var(--black);
-    padding: 0.9rem 2rem; font-size: 0.78rem; letter-spacing: 0.1em;
-    text-transform: uppercase; text-decoration: none;
-    border: 1px solid var(--black); transition: all 0.2s;
-    font-family: var(--sans); font-weight: 400; cursor: pointer;
-  }
-  .btn-secondary:hover { background: var(--black); color: var(--white); }
-
-  /* FOOTER */
-  footer {
-    background: var(--black); color: rgba(255,255,255,0.4);
-    padding: 2.5rem 5vw; display: flex;
-    justify-content: space-between; align-items: center;
-    font-size: 0.75rem; letter-spacing: 0.05em;
-  }
-  .footer-brand { font-family: var(--serif); font-size: 1rem; color: rgba(255,255,255,0.6); font-weight: 300; }
-  .footer-location { color: var(--gold); opacity: 0.8; }
-
-  /* ANIMATIONS */
-  .fade-in { opacity: 0; transform: translateY(24px); transition: opacity 0.7s ease, transform 0.7s ease; }
-  .fade-in.visible { opacity: 1; transform: translateY(0); }
-
-  /* RESPONSIVE */
-  @media (max-width: 900px) {
-    .hero { grid-template-columns: 1fr; min-height: auto; padding-top: 8rem; padding-bottom: 4rem; }
-    .hero-visual { display: none; }
-    .about-grid { grid-template-columns: 1fr; gap: 3rem; }
-    .expertise-grid { grid-template-columns: 1fr 1fr; }
-    .meta-grid { grid-template-columns: 1fr; }
-    .timeline-item { grid-template-columns: 120px 1fr; gap: 1.5rem; }
-    .nav-links { display: none; }
-  }
-  @media (max-width: 600px) {
-    .expertise-grid { grid-template-columns: 1fr; }
-    .about-skills { grid-template-columns: 1fr; }
-    footer { flex-direction: column; gap: 0.5rem; text-align: center; }
-  }
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/img/bouillabaisse.webp">
+<link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
 
-<nav id="nav">
-  <a href="#" class="nav-logo">Alexandre Collot</a>
-  <ul class="nav-links">
-    <li><a href="#about">About</a></li>
-    <li><a href="#experience">Experience</a></li>
-    <li><a href="#expertise">Expertise</a></li>
-    <li><a href="#contact">Contact</a></li>
-  </ul>
-</nav>
+<a class="skip-link" href="#main" data-en="Skip to content">Aller au contenu</a>
 
-<!-- HERO -->
-<section class="hero" id="home">
-  <div class="hero-text fade-in">
-    <div class="hero-eyebrow">Available — Miami, FL</div>
-    <h1>Executive<br><em>Chef</em> &amp;<br>Concept<br>Creator</h1>
-    <p class="hero-subtitle">
-      25+ years crafting exceptional culinary experiences across France, Switzerland, England, Thailand and the United States.
+<!-- ══════════════ NAV ══════════════ -->
+<header class="nav">
+  <a href="#top" class="nav__brand">
+    <span class="nav__mark">Alexandre Collot</span>
+    <span class="nav__tag" data-en="Executive chef · Private chef">Chef exécutif · Chef privé</span>
+  </a>
+
+  <nav aria-label="Navigation principale">
+    <ul class="nav__links">
+      <li><a href="#services" data-en="Services">Prestations</a></li>
+      <li><a href="#signature" data-en="Signature">Signature</a></li>
+      <li><a href="#parcours" data-en="Career">Parcours</a></li>
+      <li><a href="#apropos" data-en="About">À propos</a></li>
+      <li><a href="#contact" data-en="Contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <div class="nav__right">
+    <div class="lang" role="group" aria-label="Langue / Language">
+      <button type="button" data-lang="fr" aria-pressed="true">FR</button>
+      <span>/</span>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="drawer"
+            aria-label="Ouvrir le menu" data-en-attr="aria-label|Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ══════════════ DRAWER (mobile) ══════════════ -->
+<div class="drawer" id="drawer">
+  <nav aria-label="Menu mobile">
+    <ul>
+      <li><a href="#services" data-en="Services">Prestations</a></li>
+      <li><a href="#signature" data-en="Signature">Signature</a></li>
+      <li><a href="#parcours" data-en="Career">Parcours</a></li>
+      <li><a href="#apropos" data-en="About">À propos</a></li>
+      <li><a href="#contact" data-en="Contact">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="drawer__foot">
+    <a href="mailto:alexcollot@protonmail.com">alexcollot@protonmail.com</a>
+    <a href="https://wa.me/17543041792">WhatsApp +1 754 304 1792</a>
+    <span data-en="Sainte-Maxime, France · Available worldwide">Sainte-Maxime, France · Disponible à l'international</span>
+  </div>
+</div>
+
+<main id="main">
+
+<!-- ══════════════ HERO ══════════════ -->
+<section class="hero" id="top">
+  <div class="hero__media">
+    <picture>
+      <source srcset="assets/img/bouillabaisse.webp" type="image/webp">
+      <img src="assets/img/bouillabaisse.jpg" alt="Bouillabaisse servie en salle : loup, saumon et fenouil rôti dans un bouillon safrané, rouille et croûtons"
+           data-en-attr="alt|Bouillabaisse served in the dining room: sea bass, salmon and roasted fennel in a saffron broth, with rouille and croutons"
+           fetchpriority="high" width="1170" height="1532">
+    </picture>
+  </div>
+  <div class="hero__scrim"></div>
+  <div class="hero__grain"></div>
+
+  <div class="hero__inner">
+    <p class="eyebrow" data-en="Sainte-Maxime · French Riviera — available worldwide">Sainte-Maxime · Côte d'Azur — disponible à l'international</p>
+    <h1 data-en="Executive chef<br>& <em>private chef</em>">Chef exécutif<br>& <em>chef privé</em></h1>
+    <p class="hero__lead" data-en="25 years of exceptional cooking across France, Switzerland, England, Thailand and the United States. From fine-dining rooms to private tables, one single standard: the produce, the craft, the emotion.">
+      25 ans de cuisine d'exception entre la France, la Suisse, l'Angleterre, la Thaïlande et les États-Unis. Des salles gastronomiques aux tables privées, une seule exigence : le produit, le geste, l'émotion.
     </p>
-    <a href="#contact" class="hero-cta">
-      Get in touch
-      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-    </a>
-  </div>
-  <div class="hero-visual fade-in" style="transition-delay:0.2s;">
-    <div class="hero-card">
-      <div class="chef-initials">AC</div>
-      <div class="hero-card-inner">
-        <div class="hero-card-label">Executive Chef</div>
-        <div class="hero-card-name">Alexandre Collot</div>
-      </div>
+    <div class="hero__cta">
+      <a href="#contact" class="btn btn--solid">
+        <span data-en="Book a private chef">Réserver un chef privé</span>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+      <a href="#signature" class="btn btn--light" data-en="See the signature plates">Voir les assiettes signature</a>
     </div>
-    <div class="stat-bar">
-      <div class="stat-item"><span class="stat-number">25+</span><span class="stat-label">Years</span></div>
-      <div class="stat-item"><span class="stat-number">5</span><span class="stat-label">Countries</span></div>
-      <div class="stat-item"><span class="stat-number">6</span><span class="stat-label">Concepts</span></div>
+  </div>
+
+  <div class="hero__stats">
+    <div class="hero__stat">
+      <b data-count="25" data-suffix="+">25+</b>
+      <span data-en="Years of experience">Ans d'expérience</span>
+    </div>
+    <div class="hero__stat">
+      <b data-count="5">5</b>
+      <span data-en="Countries">Pays</span>
+    </div>
+    <div class="hero__stat">
+      <b data-count="6">6</b>
+      <span data-en="Concepts created">Concepts créés</span>
+    </div>
+    <div class="hero__stat">
+      <b>Rolex</b>
+      <span data-en="Private chef to the CEO">Chef privé du CEO</span>
     </div>
   </div>
 </section>
 
-<!-- ABOUT -->
-<section id="about">
-  <div class="section-label">About</div>
-  <h2>A Chef Who Thinks Like<br>an <em>Entrepreneur</em></h2>
-  <div class="about-grid">
-    <div class="about-text fade-in">
-      <p>Alexandre Collot is an international Executive Chef with over 25 years of experience in premium environments across France, Switzerland, England, Thailand and the United States.</p>
-      <p>What sets Alexandre apart is a rare dual background: before building his culinary career, he spent seven years as a Wealth Manager at UBS Geneva — giving him a financial discipline and strategic mindset that most chefs simply don't have. He doesn't just cook; he builds, optimizes, and scales.</p>
-      <p>From serving as Private Chef to the CEO of Rolex, to founding and successfully selling multiple restaurant concepts, Alexandre brings creativity, operational rigor, and P&L ownership to every role he takes on.</p>
-      <p>Currently based in Sainte-Maxime, France, and actively seeking Executive Chef opportunities in the Miami market. Open to relocation immediately.</p>
-    </div>
-    <div class="about-skills fade-in" style="transition-delay:0.15s;">
-      <div class="skill-card">
-        <div class="skill-icon">🍽</div>
-        <div class="skill-title">Culinary Mastery</div>
-        <div class="skill-desc">French, Italian, Mediterranean, International. CAP Cuisine, CAP Pastry & Pizzaiolo certified.</div>
-      </div>
-      <div class="skill-card">
-        <div class="skill-icon">📊</div>
-        <div class="skill-title">P&L Management</div>
-        <div class="skill-desc">Full ownership of budgets, food cost, margins and financial performance.</div>
-      </div>
-      <div class="skill-card">
-        <div class="skill-icon">💡</div>
-        <div class="skill-title">Concept Creation</div>
-        <div class="skill-desc">Opened, developed, restructured and sold multiple restaurant concepts successfully.</div>
-      </div>
-      <div class="skill-card">
-        <div class="skill-icon">👥</div>
-        <div class="skill-title">Team Leadership</div>
-        <div class="skill-desc">Multicultural brigade management, recruitment, training and excellence culture.</div>
-      </div>
-    </div>
+<!-- ══════════════ TICKER ══════════════ -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker__track">
+    <span data-en="Private dinners">Dîners privés</span>
+    <span data-en="Villas &amp; yachts">Villas &amp; yachts</span>
+    <span data-en="Chef at home">Chef à domicile</span>
+    <span data-en="Kitchen direction">Direction de cuisine</span>
+    <span data-en="F&amp;B consulting">Conseil F&amp;B</span>
+    <span data-en="Private events">Événements privés</span>
+    <span data-en="Private dinners">Dîners privés</span>
+    <span data-en="Villas &amp; yachts">Villas &amp; yachts</span>
+    <span data-en="Chef at home">Chef à domicile</span>
+    <span data-en="Kitchen direction">Direction de cuisine</span>
+    <span data-en="F&amp;B consulting">Conseil F&amp;B</span>
+    <span data-en="Private events">Événements privés</span>
+  </div>
+</div>
+
+<!-- ══════════════ SERVICES ══════════════ -->
+<section class="services" id="services">
+  <div class="sec-head reveal">
+    <p class="eyebrow" data-en="Services">Prestations</p>
+    <h2 data-en="Four ways to <em>work together</em>">Quatre façons de <em>travailler ensemble</em></h2>
+    <p class="lead" data-en="From an intimate dinner for two to taking over an entire kitchen — the same method: understand the setting, build the menu around it, then execute without compromise.">
+      Du dîner intime à deux à la reprise complète d'une cuisine — une même méthode : comprendre le cadre, construire la carte autour, puis exécuter sans compromis.
+    </p>
+  </div>
+
+  <div class="services__grid">
+    <article class="service reveal">
+      <span class="service__num">01</span>
+      <h3 data-en="Private chef at home">Chef privé à domicile</h3>
+      <p data-en="Villas, yachts, private residences. A menu built with you, produce sourced the same morning, service at the table and the kitchen left spotless. From two covers to a forty-guest dinner.">
+        Villas, yachts, résidences privées. Une carte construite avec vous, un marché fait le matin même, le service à table et la cuisine rendue impeccable. De deux couverts à un dîner de quarante invités.
+      </p>
+      <ul>
+        <li data-en="Menu designed to your taste &amp; dietary needs">Menu conçu selon vos goûts et contraintes</li>
+        <li data-en="Sourcing, cooking, service, clean-up">Sourcing, cuisine, service, remise en état</li>
+        <li data-en="French, Italian, Mediterranean, international">Français, italien, méditerranéen, international</li>
+      </ul>
+    </article>
+
+    <article class="service reveal">
+      <span class="service__num">02</span>
+      <h3 data-en="Kitchen direction">Direction de cuisine</h3>
+      <p data-en="Taking full charge of a kitchen: menu, brigade, food cost, HACCP, written procedures. Permanent postings or interim executive-chef assignments, in France or abroad.">
+        Prise en main complète d'une cuisine : carte, brigade, coût matière, HACCP, procédures écrites. Missions permanentes ou remplacements de direction, en France comme à l'étranger.
+      </p>
+      <ul>
+        <li data-en="Menu engineering &amp; margin control">Ingénierie de carte et pilotage des marges</li>
+        <li data-en="Recruiting, training, brigade management">Recrutement, formation, management de brigade</li>
+        <li data-en="HACCP, audits, SOP writing">HACCP, audits, rédaction des procédures</li>
+      </ul>
+    </article>
+
+    <article class="service reveal">
+      <span class="service__num">03</span>
+      <h3 data-en="Concept creation &amp; consulting">Création de concept &amp; conseil</h3>
+      <p data-en="From the idea to opening day: culinary identity, menu engineering, suppliers, pricing, profitability. Six concepts opened, developed and sold — with a wealth manager's reading of the numbers.">
+        De l'idée au jour de l'ouverture : identité culinaire, ingénierie de carte, fournisseurs, pricing, rentabilité. Six concepts ouverts, développés puis cédés — avec la lecture des chiffres d'un ancien gestionnaire de fortune.
+      </p>
+      <ul>
+        <li data-en="Positioning &amp; culinary identity">Positionnement et identité culinaire</li>
+        <li data-en="P&amp;L, food cost, business plan">P&amp;L, coût matière, business plan</li>
+        <li data-en="Repositioning of existing venues">Repositionnement d'établissements existants</li>
+      </ul>
+    </article>
+
+    <article class="service reveal">
+      <span class="service__num">04</span>
+      <h3 data-en="Events &amp; receptions">Événements &amp; réceptions</h3>
+      <p data-en="Weddings, birthdays, corporate receptions, standing dinners. Full logistics — team, equipment, timing — for a service that runs invisibly.">
+        Mariages, anniversaires, réceptions d'entreprise, cocktails dînatoires. Logistique complète — équipe, matériel, timing — pour un service qui se fait oublier.
+      </p>
+      <ul>
+        <li data-en="Tailored menus, from canapés to plated dinners">Cartes sur mesure, de la bouchée à l'assiette dressée</li>
+        <li data-en="Team &amp; equipment provided">Équipe et matériel fournis</li>
+        <li data-en="High-volume experience: up to several hundred covers">Expérience du volume : jusqu'à plusieurs centaines de couverts</li>
+      </ul>
+    </article>
   </div>
 </section>
 
-<!-- EXPERIENCE -->
-<section id="experience" class="experience">
-  <div class="section-label">Career</div>
-  <h2>Professional <em>Journey</em></h2>
+<!-- ══════════════ SIGNATURE / GALERIE ══════════════ -->
+<section class="signature" id="signature">
+  <div class="sec-head reveal">
+    <p class="eyebrow" data-en="Signature">Signature</p>
+    <h2 data-en="What leaves <em>the pass</em>">Ce qui sort <em>du passe</em></h2>
+    <p class="lead" data-en="A few plates, photographed as they were sent out. No styling, no retouching — the kitchen as it actually is.">
+      Quelques assiettes, photographiées telles qu'elles ont été envoyées. Sans stylisme, sans retouche — la cuisine telle qu'elle est.
+    </p>
+  </div>
+
+  <div class="gallery">
+
+    <button class="plate plate--a reveal" type="button" aria-label="Agrandir : thon mi-cuit au sésame" data-en-attr="aria-label|Enlarge: sesame-seared tuna">
+      <picture>
+        <source srcset="assets/img/thon-sesame.webp" type="image/webp">
+        <img src="assets/img/thon-sesame.jpg" loading="lazy" width="1170" height="1513"
+             alt="Thon mi-cuit en croûte de sésame noir et blanc, slaw de chou et carotte, pousses fraîches et sauce ponzu"
+             data-en-attr="alt|Seared tuna in a black and white sesame crust, cabbage and carrot slaw, fresh shoots and ponzu sauce">
+      </picture>
+      <span class="plate__cap">
+        <span class="plate__tag" data-en="Starter · Signature">Entrée · Signature</span>
+        <span class="plate__name" data-en="Sesame-seared tuna, crisp slaw, ponzu">Thon mi-cuit au sésame, slaw croquant, ponzu</span>
+      </span>
+    </button>
+
+    <button class="plate plate--b reveal" type="button" aria-label="Agrandir : bouillabaisse" data-en-attr="aria-label|Enlarge: bouillabaisse">
+      <picture>
+        <source srcset="assets/img/bouillabaisse.webp" type="image/webp">
+        <img src="assets/img/bouillabaisse.jpg" loading="lazy" width="1170" height="1532"
+             alt="Bouillabaisse : loup, saumon, pomme de terre et fenouil rôti dans un bouillon safrané, servie avec rouille, gruyère et pain de campagne"
+             data-en-attr="alt|Bouillabaisse: sea bass, salmon, potato and roasted fennel in a saffron broth, served with rouille, gruyère and country bread">
+      </picture>
+      <span class="plate__cap">
+        <span class="plate__tag" data-en="Main course · Provence">Plat · Provence</span>
+        <span class="plate__name" data-en="Bouillabaisse, saffron rouille, roasted fennel">Bouillabaisse, rouille safranée, fenouil rôti</span>
+      </span>
+    </button>
+
+    <button class="plate plate--c reveal" type="button" aria-label="Agrandir : tiramisu enveloppe" data-en-attr="aria-label|Enlarge: envelope tiramisu">
+      <picture>
+        <source srcset="assets/img/tiramisu-enveloppe.webp" type="image/webp">
+        <img src="assets/img/tiramisu-enveloppe.jpg" loading="lazy" width="1170" height="1533"
+             alt="Dessert en forme d'enveloppe scellée d'un cachet doré, poudré de cacao et de sucre glace sur assiette blanche"
+             data-en-attr="alt|Envelope-shaped dessert sealed with a gold wax stamp, dusted with cocoa and icing sugar on a white plate">
+      </picture>
+      <span class="plate__cap">
+        <span class="plate__tag" data-en="Dessert · Signature">Dessert · Signature</span>
+        <span class="plate__name" data-en="Envelope tiramisu, cocoa and gold seal">Tiramisu « Enveloppe », cacao et sceau doré</span>
+      </span>
+    </button>
+
+    <button class="plate plate--d reveal" type="button" aria-label="Agrandir : chèvre chaud" data-en-attr="aria-label|Enlarge: torched goat cheese">
+      <picture>
+        <source srcset="assets/img/chevre-chaud.webp" type="image/webp">
+        <img src="assets/img/chevre-chaud.jpg" loading="lazy" width="1170" height="1499"
+             alt="Fromage de chèvre brûlé au chalumeau posé sur un lit de mesclun, réduction de balsamique projetée sur l'assiette"
+             data-en-attr="alt|Torched goat cheese on a bed of mesclun, with balsamic reduction flicked across the plate">
+      </picture>
+      <span class="plate__cap">
+        <span class="plate__tag" data-en="Starter · Terroir">Entrée · Terroir</span>
+        <span class="plate__name" data-en="Torched goat cheese, mesclun, aged balsamic">Chèvre brûlé, mesclun, balsamique vieilli</span>
+      </span>
+    </button>
+
+    <button class="plate plate--e reveal" type="button" aria-label="Agrandir : fruits frais taillés" data-en-attr="aria-label|Enlarge: hand-cut fresh fruit">
+      <picture>
+        <source srcset="assets/img/fruits-frais.webp" type="image/webp">
+        <img src="assets/img/fruits-frais.jpg" loading="lazy" width="1170" height="1529"
+             alt="Assiette de fruits frais taillés à la main : ananas ciselé, pomme en éventail, melon, fraises, kiwi, framboises, raisin et fruit de la passion, zestes de citron vert"
+             data-en-attr="alt|Plate of hand-cut fresh fruit: carved pineapple, fanned apple, melon, strawberries, kiwi, raspberries, grapes and passion fruit, finished with lime zest">
+      </picture>
+      <span class="plate__cap">
+        <span class="plate__tag" data-en="Dessert · Knife work">Dessert · Travail du couteau</span>
+        <span class="plate__name" data-en="Hand-cut seasonal fruit, lime zest, mint">Fruits de saison taillés main, zestes de citron vert, menthe</span>
+      </span>
+    </button>
+
+  </div>
+</section>
+
+<!-- ══════════════ À PROPOS ══════════════ -->
+<section id="apropos">
+  <div class="sec-head reveal">
+    <p class="eyebrow" data-en="About">À propos</p>
+    <h2 data-en="A chef who reads <em>a balance sheet</em>">Un chef qui sait lire <em>un bilan</em></h2>
+  </div>
+
+  <div class="about__grid">
+    <div class="about__text reveal">
+      <p data-en="Alexandre Collot is an international executive chef with more than 25 years spent in demanding kitchens across France, Switzerland, England, Thailand and the United States.">
+        Alexandre Collot est un chef exécutif international, fort de plus de 25 années passées dans des cuisines exigeantes, entre la France, la Suisse, l'Angleterre, la Thaïlande et les États-Unis.
+      </p>
+      <p data-en="His path is an unusual one. Before building his culinary career, he spent seven years as a wealth manager at UBS in Geneva — a training that left him with a financial discipline and a strategic reading of a business that very few chefs have. He does not only cook: he builds, optimises and scales.">
+        Son parcours est atypique. Avant de construire sa carrière culinaire, il a passé sept ans comme gestionnaire de fortune chez UBS à Genève — une formation qui lui a laissé une discipline financière et une lecture stratégique de l'entreprise que très peu de chefs possèdent. Il ne fait pas que cuisiner : il construit, optimise et développe.
+      </p>
+
+      <blockquote class="quote">
+        <p data-en="A kitchen is not judged on the plate alone. It is also judged at the end of the month.">
+          Une cuisine ne se juge pas seulement dans l'assiette. Elle se juge aussi à la fin du mois.
+        </p>
+        <cite data-en="Alexandre Collot">Alexandre Collot</cite>
+      </blockquote>
+
+      <p data-en="From private chef to the CEO of Rolex, to founding and successfully selling several restaurant concepts, Alexandre brings creativity, operational rigour and full P&amp;L ownership to every kitchen he takes on.">
+        De chef privé du président de Rolex à la création puis la cession réussie de plusieurs concepts de restaurant, Alexandre apporte à chaque cuisine créativité, rigueur opérationnelle et pleine responsabilité du compte d'exploitation.
+      </p>
+      <p data-en="He is currently based in Sainte-Maxime, on the French Riviera, where he runs the kitchens of Casino Barrière — and takes private-chef assignments across the Riviera and internationally. He remains open to executive-chef opportunities in the Miami market, with immediate relocation.">
+        Il est aujourd'hui installé à Sainte-Maxime, sur la Côte d'Azur, où il dirige les cuisines du Casino Barrière — et intervient comme chef privé sur toute la Côte et à l'international. Il reste ouvert aux opportunités de chef exécutif sur le marché de Miami, avec une mobilité immédiate.
+      </p>
+    </div>
+
+    <dl class="about__aside reveal">
+      <div class="fact">
+        <dt data-en="Based in">Basé à</dt>
+        <dd>Sainte-Maxime, Var, France
+          <small data-en="Riviera, Monaco, Paris — and beyond on request">Côte d'Azur, Monaco, Paris — et au-delà sur demande</small>
+        </dd>
+      </div>
+      <div class="fact">
+        <dt data-en="Cuisines">Cuisines</dt>
+        <dd data-en="French, Italian, Mediterranean, international
+          <small>Certified in cooking, pastry and pizzaiolo</small>">Française, italienne, méditerranéenne, internationale
+          <small>Diplômé en cuisine, pâtisserie et pizzaiolo</small>
+        </dd>
+      </div>
+      <div class="fact">
+        <dt data-en="Formats">Formats</dt>
+        <dd data-en="From 2 to 400 covers
+          <small>Private dinners, receptions, restaurant service</small>">De 2 à 400 couverts
+          <small>Dîners privés, réceptions, service en salle</small>
+        </dd>
+      </div>
+      <div class="fact">
+        <dt data-en="Languages">Langues</dt>
+        <dd data-en="French (native), English (fluent)">Français (langue maternelle), anglais (courant)</dd>
+      </div>
+      <div class="fact">
+        <dt data-en="Availability">Disponibilité</dt>
+        <dd><span class="pulse" data-en="Taking bookings">Réservations ouvertes</span></dd>
+      </div>
+    </dl>
+  </div>
+</section>
+
+<!-- ══════════════ PARCOURS ══════════════ -->
+<section class="career" id="parcours">
+  <div class="sec-head reveal">
+    <p class="eyebrow" data-en="Career">Parcours</p>
+    <h2 data-en="Thirty years <em>of kitchens</em>">Trente ans <em>de cuisines</em></h2>
+    <p class="lead" data-en="Private houses, corporate catering, owned restaurants, consulting, and today a premium gaming and dining destination on the Riviera.">
+      Maisons privées, restauration collective, restaurants en propre, conseil, et aujourd'hui une destination de jeu et de table haut de gamme sur la Côte d'Azur.
+    </p>
+  </div>
+
   <div class="timeline">
-    <div class="timeline-item fade-in">
-      <div class="timeline-period">2025 — Present</div>
+
+    <article class="tl reveal">
+      <div class="tl__when" data-en="2025 — Present">2025 — Aujourd'hui</div>
       <div>
-        <div class="timeline-role">Executive Chef</div>
-        <div class="timeline-company">Casino Barrière — Sainte-Maxime, France</div>
-        <div class="timeline-desc">Full culinary direction of a premium gaming and dining destination. Menu engineering, team leadership and operational excellence in a high-volume luxury environment.</div>
+        <h3 class="tl__role" data-en="Executive Chef">Chef exécutif</h3>
+        <p class="tl__where">Casino Barrière — Sainte-Maxime, France</p>
+        <p class="tl__what" data-en="Full culinary direction of a premium gaming and dining destination. Menu engineering, leadership of the brigade and operational excellence in a high-volume luxury environment.">
+          Direction culinaire complète d'une destination de jeu et de restauration haut de gamme. Ingénierie de carte, management de la brigade et excellence opérationnelle dans un environnement de luxe à fort volume.
+        </p>
       </div>
-    </div>
-    <div class="timeline-item fade-in">
-      <div class="timeline-period">2021 — 2024</div>
+    </article>
+
+    <article class="tl reveal">
+      <div class="tl__when">2021 — 2024</div>
       <div>
-        <div class="timeline-role">Owner & Executive Chef</div>
-        <div class="timeline-company">Italian Restaurant — Florida, USA</div>
-        <div class="timeline-desc">Full ownership of an Italian concept in Florida. Concept development, kitchen management, front-of-house coordination, and complete financial oversight from day one.</div>
+        <h3 class="tl__role" data-en="Owner &amp; Executive Chef">Propriétaire &amp; chef exécutif</h3>
+        <p class="tl__where" data-en="Italian restaurant — Florida, USA">Restaurant italien — Floride, États-Unis</p>
+        <p class="tl__what" data-en="Sole ownership of an Italian concept in Florida. Concept development, kitchen management, front-of-house coordination and complete financial oversight from day one.">
+          Propriété pleine et entière d'un concept italien en Floride. Développement du concept, gestion de la cuisine, coordination de la salle et pilotage financier complet dès le premier jour.
+        </p>
       </div>
-    </div>
-    <div class="timeline-item fade-in">
-      <div class="timeline-period">2018 — 2021</div>
+    </article>
+
+    <article class="tl reveal">
+      <div class="tl__when">2018 — 2021</div>
       <div>
-        <div class="timeline-role">Restaurant Consultant</div>
-        <div class="timeline-company">Independent — France & International</div>
-        <div class="timeline-desc">Strategic consulting for restaurant groups on concept repositioning, menu redesign, operational efficiency and profitability improvement.</div>
+        <h3 class="tl__role" data-en="Restaurant consultant">Consultant en restauration</h3>
+        <p class="tl__where" data-en="Independent — France &amp; international">Indépendant — France &amp; international</p>
+        <p class="tl__what" data-en="Strategic consulting for restaurant groups: concept repositioning, menu redesign, operational efficiency and profitability recovery.">
+          Conseil stratégique auprès de groupes de restauration : repositionnement de concept, refonte de carte, efficacité opérationnelle et redressement de la rentabilité.
+        </p>
       </div>
-    </div>
-    <div class="timeline-item fade-in">
-      <div class="timeline-period">2008 — 2018</div>
+    </article>
+
+    <article class="tl reveal">
+      <div class="tl__when">2008 — 2018</div>
       <div>
-        <div class="timeline-role">Founder & Executive Chef</div>
-        <div class="timeline-company">Le Mustang · Le Cochon qui Rit · L'Âne Rouge · L'Entrecôte</div>
-        <div class="timeline-desc">Serial restaurant entrepreneur — opened, developed and managed four distinct dining concepts over a decade. Full lifecycle from concept creation to successful exit.</div>
+        <h3 class="tl__role" data-en="Founder &amp; Executive Chef">Fondateur &amp; chef exécutif</h3>
+        <p class="tl__where">Le Mustang · Le Cochon qui Rit · L'Âne Rouge · L'Entrecôte</p>
+        <p class="tl__what" data-en="Serial restaurant entrepreneur — four distinct concepts opened, developed and managed over a decade. Full lifecycle, from the first sketch to a successful exit.">
+          Entrepreneur en série de la restauration — quatre concepts distincts ouverts, développés et gérés en une décennie. Cycle complet, de la première esquisse à la cession réussie.
+        </p>
       </div>
-    </div>
-    <div class="timeline-item fade-in">
-      <div class="timeline-period">2001 — 2008</div>
+    </article>
+
+    <article class="tl reveal">
+      <div class="tl__when">2001 — 2008</div>
       <div>
-        <div class="timeline-role">Wealth Manager</div>
-        <div class="timeline-company">UBS SA — Geneva, Switzerland</div>
-        <div class="timeline-desc">Seven years in private banking managing high-net-worth client portfolios. UBS Development Programme Advanced & CFPI Federal Master in Financial Analysis.</div>
+        <h3 class="tl__role" data-en="Wealth Manager">Gestionnaire de fortune</h3>
+        <p class="tl__where">UBS SA — Genève, Suisse</p>
+        <p class="tl__what" data-en="Seven years in private banking, managing high-net-worth client portfolios. UBS Development Programme Advanced and CFPI Swiss Federal Master in Financial Analysis.">
+          Sept années en banque privée, à gérer des portefeuilles de clients fortunés. UBS Development Programme Advanced et Maîtrise fédérale CFPI en analyse financière.
+        </p>
       </div>
-    </div>
-    <div class="timeline-item fade-in">
-      <div class="timeline-period">1999 — 2001</div>
+    </article>
+
+    <article class="tl reveal">
+      <div class="tl__when">1999 — 2001</div>
       <div>
-        <div class="timeline-role">Head Chef</div>
-        <div class="timeline-company">Compass Group for Procter & Gamble</div>
-        <div class="timeline-desc">Corporate catering excellence for one of the world's largest consumer goods companies — high-volume precision and consistent quality standards at scale.</div>
+        <h3 class="tl__role" data-en="Head Chef">Chef de cuisine</h3>
+        <p class="tl__where" data-en="Compass Group, for Procter &amp; Gamble">Compass Group, pour Procter &amp; Gamble</p>
+        <p class="tl__what" data-en="Corporate catering for one of the world's largest consumer-goods companies — high-volume precision and consistent standards at scale.">
+          Restauration d'entreprise pour l'un des plus grands groupes mondiaux de biens de consommation — précision à fort volume et constance des standards à grande échelle.
+        </p>
       </div>
-    </div>
-    <div class="timeline-item fade-in">
-      <div class="timeline-period">1994 — 1999</div>
+    </article>
+
+    <article class="tl reveal">
+      <div class="tl__when">1994 — 1999</div>
       <div>
-        <div class="timeline-role">Private Chef</div>
-        <div class="timeline-company">Patrick Heiniger — CEO, Rolex SA</div>
-        <div class="timeline-desc">Exclusive private chef to the Chief Executive of Rolex — crafting bespoke dining experiences for one of the world's most distinguished luxury executives and his guests.</div>
+        <h3 class="tl__role" data-en="Private Chef">Chef privé</h3>
+        <p class="tl__where" data-en="Patrick Heiniger — CEO, Rolex SA">Patrick Heiniger — président de Rolex SA</p>
+        <p class="tl__what" data-en="Exclusive private chef to the chief executive of Rolex — bespoke dining for one of the most distinguished figures in luxury, and for his guests.">
+          Chef privé exclusif du président de Rolex — tables sur mesure pour l'une des figures les plus distinguées du luxe et pour ses invités.
+        </p>
       </div>
-    </div>
-    <div class="timeline-item fade-in">
-      <div class="timeline-period">1992 — 1994</div>
+    </article>
+
+    <article class="tl reveal">
+      <div class="tl__when">1992 — 1994</div>
       <div>
-        <div class="timeline-role">Culinary Foundations</div>
-        <div class="timeline-company">Various International Positions</div>
-        <div class="timeline-desc">Early international experience laying the technical and cultural groundwork for a global culinary career.</div>
+        <h3 class="tl__role" data-en="Culinary foundations">Les fondations</h3>
+        <p class="tl__where" data-en="Various international positions">Postes internationaux divers</p>
+        <p class="tl__what" data-en="Early international experience laying the technical and cultural groundwork for a global culinary career.">
+          Premières expériences internationales, posant les bases techniques et culturelles d'une carrière culinaire mondiale.
+        </p>
       </div>
-    </div>
+    </article>
+
   </div>
 </section>
 
-<!-- EXPERTISE -->
+<!-- ══════════════ EXPERTISE ══════════════ -->
 <section id="expertise">
-  <div class="section-label">What I Bring</div>
-  <h2>Areas of <em>Excellence</em></h2>
-  <div class="expertise-grid">
-    <div class="expertise-item fade-in">
-      <div class="expertise-num">01</div>
-      <div class="expertise-title">Concept Development</div>
-      <div class="expertise-text">From vision to opening day — culinary identity, menu engineering, brand positioning, supplier relationships and guest experience design.</div>
+  <div class="sec-head reveal">
+    <p class="eyebrow" data-en="What I bring">Ce que j'apporte</p>
+    <h2 data-en="Areas of <em>excellence</em>">Domaines d'<em>excellence</em></h2>
+  </div>
+
+  <div class="skills__grid">
+    <article class="skill reveal">
+      <div class="skill__num">01</div>
+      <h3 data-en="Concept development">Développement de concept</h3>
+      <p data-en="From vision to opening day — culinary identity, menu engineering, brand positioning, supplier relationships and guest-experience design.">
+        De la vision au jour de l'ouverture — identité culinaire, ingénierie de carte, positionnement de marque, relations fournisseurs et conception de l'expérience client.
+      </p>
+    </article>
+    <article class="skill reveal">
+      <div class="skill__num">02</div>
+      <h3 data-en="Operational management">Gestion opérationnelle</h3>
+      <p data-en="Full kitchen operations, HACCP compliance, quality audits, SOP writing and process optimisation for efficiency and consistency at scale.">
+        Pilotage complet de la cuisine, conformité HACCP, audits qualité, rédaction des procédures et optimisation des process pour l'efficacité et la constance à grande échelle.
+      </p>
+    </article>
+    <article class="skill reveal">
+      <div class="skill__num">03</div>
+      <h3 data-en="Financial performance">Performance financière</h3>
+      <p data-en="P&amp;L ownership, budget control, food-cost optimisation, margin analysis — a financial background most chefs simply do not have.">
+        Responsabilité du P&amp;L, contrôle budgétaire, optimisation du coût matière, analyse des marges — une formation financière que la plupart des chefs n'ont tout simplement pas.
+      </p>
+    </article>
+    <article class="skill reveal">
+      <div class="skill__num">04</div>
+      <h3 data-en="Team building">Construction d'équipe</h3>
+      <p data-en="Recruiting, mentoring and leading multicultural brigades. Building cultures of excellence, accountability and pride in the craft.">
+        Recrutement, accompagnement et direction de brigades multiculturelles. Construire une culture d'excellence, de responsabilité et de fierté du métier.
+      </p>
+    </article>
+    <article class="skill reveal">
+      <div class="skill__num">05</div>
+      <h3 data-en="Culinary range">Registre culinaire</h3>
+      <p data-en="French haute cuisine, Italian, Mediterranean and international. CAP Cuisine, CAP Pastry and pizzaiolo certified — versatile at the highest level.">
+        Haute cuisine française, italienne, méditerranéenne et internationale. CAP cuisine, CAP pâtisserie et diplôme de pizzaiolo — polyvalent au plus haut niveau.
+      </p>
+    </article>
+    <article class="skill reveal">
+      <div class="skill__num">06</div>
+      <h3 data-en="International agility">Agilité internationale</h3>
+      <p data-en="25+ years across France, Switzerland, England, Thailand and the USA. Fluent English, culturally versatile, immediately mobile.">
+        Plus de 25 ans entre la France, la Suisse, l'Angleterre, la Thaïlande et les États-Unis. Anglais courant, aisance culturelle, mobilité immédiate.
+      </p>
+    </article>
+  </div>
+</section>
+
+<!-- ══════════════ FORMATION / LANGUES / OUTILS ══════════════ -->
+<section id="formation">
+  <div class="sec-head reveal">
+    <p class="eyebrow" data-en="Background">Formation</p>
+    <h2 data-en="Diplomas, languages <em>and tools</em>">Diplômes, langues <em>et outils</em></h2>
+  </div>
+
+  <div class="bg-grid reveal">
+    <div class="bg-block">
+      <h3 data-en="Education">Diplômes</h3>
+      <div class="row"><span>CAP Cuisinier</span><span data-en="Culinary arts">Arts culinaires</span></div>
+      <div class="row"><span>CAP Pâtissier</span><span data-en="Pastry arts">Pâtisserie</span></div>
+      <div class="row"><span>Diplôme de Pizzaiolo</span><span data-en="Pizza mastery">Maîtrise de la pizza</span></div>
+      <div class="row"><span>UBS Development Programme Advanced</span><span data-en="Finance &amp; strategy">Finance &amp; stratégie</span></div>
+      <div class="row"><span>CFPI Maîtrise fédérale</span><span data-en="Federal master · financial analysis">Analyse financière</span></div>
     </div>
-    <div class="expertise-item fade-in">
-      <div class="expertise-num">02</div>
-      <div class="expertise-title">Operational Management</div>
-      <div class="expertise-text">Full kitchen operations, HACCP compliance, quality audits, SOP creation and process optimization for efficiency and consistency at scale.</div>
+
+    <div class="bg-block">
+      <h3 data-en="Languages">Langues</h3>
+      <div class="row">
+        <span data-en="French">Français</span>
+        <span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><small data-en="Native">Langue maternelle</small></span>
+      </div>
+      <div class="row">
+        <span data-en="English">Anglais</span>
+        <span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><small data-en="Fluent">Courant</small></span>
+      </div>
+      <div class="row">
+        <span data-en="Italian">Italien</span>
+        <span class="dots"><i class="on"></i><i class="on"></i><i></i><i></i><i></i><small data-en="Kitchen level">Niveau cuisine</small></span>
+      </div>
     </div>
-    <div class="expertise-item fade-in">
-      <div class="expertise-num">03</div>
-      <div class="expertise-title">Financial Performance</div>
-      <div class="expertise-text">P&L ownership, budget control, food cost optimization, margin analysis. A financial background that most chefs simply don't have.</div>
-    </div>
-    <div class="expertise-item fade-in">
-      <div class="expertise-num">04</div>
-      <div class="expertise-title">Team Building</div>
-      <div class="expertise-text">Recruiting, mentoring and leading multicultural brigades. Building cultures of excellence, accountability and pride in the craft.</div>
-    </div>
-    <div class="expertise-item fade-in">
-      <div class="expertise-num">05</div>
-      <div class="expertise-title">Culinary Range</div>
-      <div class="expertise-text">French haute cuisine, Italian, Mediterranean and international. CAP Cuisine, CAP Pastry and Pizzaiolo certified — versatile at the highest level.</div>
-    </div>
-    <div class="expertise-item fade-in">
-      <div class="expertise-num">06</div>
-      <div class="expertise-title">International Agility</div>
-      <div class="expertise-text">25+ years across France, Switzerland, England, Thailand and the USA. Fluent English. Culturally versatile, globally minded, immediately mobile.</div>
+
+    <div class="bg-block">
+      <h3 data-en="Tools">Outils</h3>
+      <div class="row"><span>Canva · Notion · Excel</span><span data-en="Management">Gestion</span></div>
+      <div class="row"><span data-en="POS systems · F&amp;B tools">Caisses · outils F&amp;B</span><span data-en="Operations">Exploitation</span></div>
+      <div class="row"><span data-en="SOP writing">Rédaction de procédures</span><span data-en="Process">Process</span></div>
+      <div class="row"><span data-en="HACCP &amp; food safety">HACCP &amp; hygiène</span><span data-en="Compliance">Conformité</span></div>
     </div>
   </div>
 </section>
 
-<!-- EDUCATION & LANGUAGES -->
-<section>
-  <div class="section-label">Background</div>
-  <h2>Education &amp; <em>Languages</em></h2>
-  <div class="meta-grid fade-in">
-    <div class="meta-block">
-      <h3>Education</h3>
-      <div class="meta-item"><span class="meta-item-name">CAP Cuisinier</span><span class="meta-item-detail">Culinary Arts</span></div>
-      <div class="meta-item"><span class="meta-item-name">CAP Pâtissier</span><span class="meta-item-detail">Pastry Arts</span></div>
-      <div class="meta-item"><span class="meta-item-name">Diplôme de Pizzaiolo</span><span class="meta-item-detail">Pizza Mastery</span></div>
-      <div class="meta-item"><span class="meta-item-name">UBS Development Programme Advanced</span><span class="meta-item-detail">Finance & Strategy</span></div>
-      <div class="meta-item"><span class="meta-item-name">CFPI Maîtrise Fédérale</span><span class="meta-item-detail">Federal Master · Financial Analysis</span></div>
-    </div>
-    <div class="meta-block">
-      <h3>Languages</h3>
-      <div class="meta-item">
-        <span class="meta-item-name">French</span>
-        <div class="lang-bar">
-          <div class="lang-dot active"></div><div class="lang-dot active"></div>
-          <div class="lang-dot active"></div><div class="lang-dot active"></div>
-          <div class="lang-dot active"></div>
-          <span style="font-size:0.72rem;color:var(--gray);margin-left:6px;">Native</span>
-        </div>
-      </div>
-      <div class="meta-item">
-        <span class="meta-item-name">English</span>
-        <div class="lang-bar">
-          <div class="lang-dot active"></div><div class="lang-dot active"></div>
-          <div class="lang-dot active"></div><div class="lang-dot active"></div>
-          <div class="lang-dot"></div>
-          <span style="font-size:0.72rem;color:var(--gray);margin-left:6px;">Fluent</span>
-        </div>
-      </div>
-      <h3 style="margin-top:2rem;">Tools</h3>
-      <div class="meta-item"><span class="meta-item-name">Canva · Notion · Excel</span><span class="meta-item-detail">Management</span></div>
-      <div class="meta-item"><span class="meta-item-name">POS Systems · F&B Tools</span><span class="meta-item-detail">Operations</span></div>
-      <div class="meta-item"><span class="meta-item-name">SOP Creation</span><span class="meta-item-detail">Process</span></div>
-    </div>
-  </div>
-</section>
+<!-- ══════════════ CONTACT ══════════════ -->
+<section class="contact" id="contact">
+  <p class="eyebrow is-centered" data-en="Get in touch">Prendre contact</p>
+  <h2 data-en="Tell me about <em>your table</em>">Parlez-moi de <em>votre table</em></h2>
+  <p class="lead" data-en="A dinner at home, a kitchen to take over, a concept to build. Send a message with the date, the place and the number of guests — you will get a proposal within 24 hours.">
+    Un dîner à la maison, une cuisine à reprendre, un concept à bâtir. Envoyez un message avec la date, le lieu et le nombre de convives — vous recevez une proposition sous 24 heures.
+  </p>
 
-<!-- CONTACT -->
-<section id="contact" class="cta-section">
-  <div class="section-label" style="justify-content:center;margin-bottom:1.5rem;">Open to Opportunities</div>
-  <h2>Let's Build Something<br><em>Exceptional</em> Together</h2>
-  <p class="cta-sub">Actively seeking Executive Chef or senior culinary leadership roles in Miami. Open to relocation immediately.</p>
-  <div class="cta-buttons">
-    <a href="mailto:alexcollot@protonmail.com" class="btn-primary">
+  <div class="contact__actions">
+    <a href="mailto:alexcollot@protonmail.com?subject=Demande%20-%20Chef%20priv%C3%A9" class="btn btn--solid" style="background:var(--bone);color:var(--ink);">
       alexcollot@protonmail.com
-      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,12 2,6"/></svg>
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 5h16a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z"/><path d="m3.5 6.5 8.5 6 8.5-6"/></svg>
     </a>
-    <a href="https://wa.me/17543041792" target="_blank" class="btn-secondary">
+    <a href="https://wa.me/17543041792" target="_blank" rel="noopener" class="btn btn--light">
       WhatsApp +1 754 304 1792
-      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8v.5z"/></svg>
     </a>
   </div>
+
+  <dl class="contact__meta">
+    <div>
+      <dt data-en="Home base">Point d'attache</dt>
+      <dd data-en="Sainte-Maxime, French Riviera<br>Travels for assignments">Sainte-Maxime, Côte d'Azur<br>Se déplace pour les missions</dd>
+    </div>
+    <div>
+      <dt data-en="Also available in">Également disponible</dt>
+      <dd data-en="Miami, FL — executive chef roles<br>Immediate relocation">Miami, FL — postes de chef exécutif<br>Mobilité immédiate</dd>
+    </div>
+    <div>
+      <dt data-en="Response time">Délai de réponse</dt>
+      <dd data-en="Within 24 hours<br>French &amp; English">Sous 24 heures<br>Français &amp; anglais</dd>
+    </div>
+  </dl>
 </section>
 
-<footer>
-  <div class="footer-brand">Alexandre Collot</div>
-  <div>Executive Chef · Concept Creator · Operational Excellence</div>
-  <div class="footer-location">Miami, FL — Available Now</div>
+</main>
+
+<footer class="footer">
+  <div class="footer__brand">Alexandre Collot</div>
+  <div data-en="Executive chef · Private chef · Concept creator">Chef exécutif · Chef privé · Créateur de concepts</div>
+  <div>© <span id="year">2026</span> — <a href="mailto:alexcollot@protonmail.com">alexcollot@protonmail.com</a></div>
 </footer>
 
-<script>
-  const nav = document.getElementById('nav');
-  window.addEventListener('scroll', () => {
-    nav.classList.toggle('scrolled', window.scrollY > 40);
-  });
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) { entry.target.classList.add('visible'); observer.unobserve(entry.target); }
-    });
-  }, { threshold: 0.1 });
-  document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+<!-- ══════════════ LIGHTBOX ══════════════ -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Galerie">
+  <button class="lb-btn lb-close" type="button" aria-label="Fermer" data-en-attr="aria-label|Close">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 6l12 12M18 6L6 18"/></svg>
+  </button>
+  <button class="lb-btn lb-prev" type="button" aria-label="Précédent" data-en-attr="aria-label|Previous">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M15 5l-7 7 7 7"/></svg>
+  </button>
+  <button class="lb-btn lb-next" type="button" aria-label="Suivant" data-en-attr="aria-label|Next">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 5l7 7-7 7"/></svg>
+  </button>
+  <figure>
+    <img src="" alt="">
+    <figcaption><b></b><span></span></figcaption>
+  </figure>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Alexandre Collot",
+  "jobTitle": "Chef exécutif & chef privé",
+  "email": "mailto:alexcollot@protonmail.com",
+  "telephone": "+1-754-304-1792",
+  "description": "Chef exécutif et chef privé, 25 ans d'expérience entre la France, la Suisse, l'Angleterre, la Thaïlande et les États-Unis.",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Sainte-Maxime",
+    "addressRegion": "Var",
+    "addressCountry": "FR"
+  },
+  "knowsLanguage": ["fr", "en"],
+  "worksFor": { "@type": "Organization", "name": "Casino Barrière Sainte-Maxime" },
+  "alumniOf": [
+    { "@type": "Organization", "name": "UBS SA, Genève" }
+  ],
+  "knowsAbout": [
+    "Cuisine française", "Cuisine italienne", "Cuisine méditerranéenne",
+    "Chef privé", "Direction de cuisine", "Création de concept de restaurant",
+    "Gestion du coût matière", "HACCP"
+  ],
+  "makesOffer": [
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Chef privé à domicile", "areaServed": "Côte d'Azur, France, international" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Direction de cuisine" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Création de concept & conseil en restauration" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Événements & réceptions privées" } }
+  ]
+}
 </script>
+
+<script src="assets/js/main.js" defer></script>
 </body>
 </html>
