@@ -1,26 +1,31 @@
 @import "tailwindcss";
-@import "@fontsource/instrument-serif/400.css";
-@import "@fontsource/instrument-serif/400-italic.css";
-@import "@fontsource-variable/geist";
+@import "@fontsource-variable/inter-tight";
+@import "@fontsource-variable/open-sans";
 @import "@fontsource-variable/geist-mono";
 
 @theme {
-  --color-paper: #f3f0e8;
-  --color-paper-2: #ebe6da;
-  --color-ink: #15171c;
-  --color-navy: #1b2b44;
-  --color-stone: #8c877c;
-  --color-rule: #d8d2c4;
-  --color-signal: #b8432b;
-  --color-ok: #2e6b4e;
-  --color-wait: #b07a22;
+  --color-paper: #ffffff;
+  --color-mist: #ededed;
+  --color-mist-2: #f6f6f6;
+  --color-ink: #000000;
+  --color-graphite: #565655;
+  --color-stone: #8a8a89;
+  --color-rule: #e2e2e2;
+  --color-teal: #009bab;
+  --color-teal-soft: #e6f5f7;
+  --color-teal-line: #c2e7eb;
+  --color-alert: #c23b2a;
+  --color-alert-soft: #fbecea;
+  --color-wait: #b9800f;
+  --color-wait-soft: #fbf3e2;
+  --color-ok: #2e7d5b;
+  --color-ok-soft: #e8f3ed;
 
-  --font-serif: "Instrument Serif", Georgia, serif;
-  --font-sans: "Geist Variable", system-ui, sans-serif;
+  --font-sans: "Inter Tight Variable", system-ui, sans-serif;
   --font-mono: "Geist Mono Variable", ui-monospace, monospace;
 }
 
 html, body {
-  background: var(--color-paper);
+  background: #ffffff;
   -webkit-font-smoothing: antialiased;
 }

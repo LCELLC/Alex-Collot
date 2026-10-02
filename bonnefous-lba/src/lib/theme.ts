@@ -1,20 +1,28 @@
-// Palette provisoire : bonnefouspartners.ch n'a pas pu être lu depuis l'environnement de build.
-// À remplacer par les valeurs de la charte dès qu'on les a.
+// Relevé sur une capture de bonnefouspartners.ch (blanc, gris des cartes, noir, teal).
+// La police du site n'est pas identifiée : Inter Tight la remplace.
 export const color = {
-  paper: "#F3F0E8",
-  paper2: "#EBE6DA",
-  ink: "#15171C",
-  navy: "#1B2B44",
-  stone: "#8C877C",
-  rule: "#D8D2C4",
-  signal: "#B8432B",
-  ok: "#2E6B4E",
-  wait: "#B07A22",
+  paper: "#FFFFFF",
+  mist: "#EDEDED",
+  mist2: "#F6F6F6",
+  ink: "#000000",
+  graphite: "#565655",
+  stone: "#8A8A89",
+  rule: "#E2E2E2",
+  teal: "#009BAB",
+  tealSoft: "#E6F5F7",
+  tealLine: "#C2E7EB",
+  tealDeep: "#00707C",
+  alert: "#C23B2A",
+  alertSoft: "#FBECEA",
+  wait: "#B9800F",
+  waitSoft: "#FBF3E2",
+  ok: "#2E7D5B",
+  okSoft: "#E8F3ED",
 } as const;
 
 export const font = {
-  serif: '"Instrument Serif", Georgia, serif',
-  sans: '"Geist Variable", system-ui, sans-serif',
+  sans: '"Inter Tight Variable", system-ui, sans-serif',
+  logo: '"Open Sans Variable", sans-serif',
   mono: '"Geist Mono Variable", ui-monospace, monospace',
 } as const;
 

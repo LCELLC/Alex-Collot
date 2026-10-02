@@ -1,0 +1,341 @@
+{
+  "scenes": [
+    {
+      "id": "accroche",
+      "title": "Accroche",
+      "start": 0,
+      "duration": 20,
+      "cues": [
+        [
+          0.6,
+          4.2,
+          "1er octobre 2026. Retenez cette date."
+        ],
+        [
+          4.6,
+          10.0,
+          "Depuis ce jour-là, une partie de notre travail de conseil peut tomber sous la loi sur le blanchiment d'argent."
+        ],
+        [
+          10.4,
+          14.2,
+          "Pas tout notre travail. Une partie. Et chez nous, rien n'est encore en place."
+        ],
+        [
+          14.6,
+          19.4,
+          "On part de zéro. Ce n'est pas un drame, mais c'est maintenant qu'il faut s'y mettre."
+        ]
+      ]
+    },
+    {
+      "id": "deux-textes",
+      "title": "Les deux textes",
+      "start": 20,
+      "duration": 30,
+      "cues": [
+        [
+          0.4,
+          6.0,
+          "Deux textes entrent en vigueur le même jour. On les mélange facilement, alors on les sépare tout de suite."
+        ],
+        [
+          6.4,
+          11.8,
+          "Le Parlement les a adoptés le 26 septembre 2025. Le Conseil fédéral a fixé l'entrée en vigueur le 12 juin 2026."
+        ],
+        [
+          12.2,
+          18.0,
+          "Le premier, c'est la LBA révisée. Elle touche notre métier : ce qu'on fait quand on conseille nos clients."
+        ],
+        [
+          18.4,
+          25.0,
+          "Le second, c'est la loi sur la transparence des personnes morales, la LTPM. Elle touche nos clients eux-mêmes, les sociétés."
+        ],
+        [
+          25.4,
+          29.4,
+          "Deux sujets, deux chantiers. On commence par le nôtre."
+        ]
+      ]
+    },
+    {
+      "id": "notre-metier",
+      "title": "Ce qui change dans notre métier",
+      "start": 50,
+      "duration": 35,
+      "cues": [
+        [
+          0.4,
+          3.4,
+          "La LBA vise maintenant une nouvelle catégorie : les conseillers."
+        ],
+        [
+          3.8,
+          9.4,
+          "Pour certaines prestations seulement : faites à titre professionnel, pour le compte de tiers, en lien avec des transactions financières."
+        ],
+        [
+          9.8,
+          20.2,
+          "La liste est précise. Achat et vente d'immeubles. Création de sociétés non opérationnelles ou de sociétés étrangères. Leur gestion, leur administration, les apports et distributions en leur faveur. Et l'achat ou la vente de sociétés à travers elles."
+        ],
+        [
+          20.6,
+          24.2,
+          "Et la domiciliation, au-delà de six mois."
+        ],
+        [
+          24.6,
+          28.8,
+          "Deux choses à retenir. On peut être concerné sans jamais toucher à l'argent du client."
+        ],
+        [
+          29.2,
+          34.6,
+          "Et on n'est pas assujetti juste parce qu'on est fiduciaire. Ce qui compte, ce sont les prestations réellement fournies."
+        ]
+      ]
+    },
+    {
+      "id": "sommes-nous-concernes",
+      "title": "Est-ce que ça nous concerne ?",
+      "start": 85,
+      "duration": 25,
+      "cues": [
+        [
+          0.4,
+          2.8,
+          "Alors, est-ce que ça nous concerne ?"
+        ],
+        [
+          3.2,
+          7.2,
+          "Le caractère professionnel est défini à l'article 12f de l'ordonnance révisée."
+        ],
+        [
+          7.6,
+          15.4,
+          "Les repères qui circulent : plus de 50 000 francs de produit brut par an, ou plus de 20 clients ou actes juridiques."
+        ],
+        [
+          15.8,
+          18.8,
+          "À confirmer dans le texte, et avec notre OAR."
+        ],
+        [
+          19.2,
+          24.6,
+          "Avec 1 200 clients, une partie de nos mandats est probablement concernée. Mais ça se vérifie mandat par mandat."
+        ]
+      ]
+    },
+    {
+      "id": "calendrier",
+      "title": "Ce qu'on doit faire, et à partir de quand",
+      "start": 110,
+      "duration": 45,
+      "cues": [
+        [
+          0.4,
+          2.4,
+          "Le calendrier, maintenant."
+        ],
+        [
+          2.8,
+          7.0,
+          "Depuis le 1er octobre, les obligations de diligence s'appliquent. Sans délai transitoire."
+        ],
+        [
+          7.4,
+          14.6,
+          "Identifier le client et l'ayant droit économique. Documenter et conserver les pièces. En cas de soupçon, communiquer au MROS."
+        ],
+        [
+          15.0,
+          20.0,
+          "Plus la formation, les contrôles internes, et le respect des sanctions prévues par la loi sur les embargos."
+        ],
+        [
+          20.4,
+          25.0,
+          "Deuxième date : le 1er décembre 2026. La demande d'affiliation à un OAR reconnu doit être déposée."
+        ],
+        [
+          25.4,
+          37.8,
+          "Pour nous, c'est un vrai chantier. Choisir l'OAR. Trier nos 1 200 clients pour trouver les mandats concernés. Écrire la directive interne et l'analyse des risques. Former plus de quarante collaborateurs. Et préparer le contrôle par une société d'audit externe, à nos frais."
+        ],
+        [
+          38.2,
+          44.6,
+          "Mais le premier travail, ce n'est pas de tout mettre en conformité. C'est de savoir quels mandats sont dans le champ."
+        ]
+      ]
+    },
+    {
+      "id": "registre",
+      "title": "Le registre de transparence",
+      "start": 155,
+      "duration": 20,
+      "cues": [
+        [
+          0.4,
+          4.6,
+          "Côté clients, la LTPM crée un registre des ayants droit économiques."
+        ],
+        [
+          5.0,
+          11.6,
+          "Les sociétés ont deux ans si leurs ayants droit sont déjà au registre du commerce comme associés ou organes. Sinon, c'est échelonné."
+        ],
+        [
+          12.0,
+          19.4,
+          "Attention à une confusion. La déclaration UBO signée par le client, le registre, l'analyse de risque LBA : ce sont trois choses différentes."
+        ]
+      ]
+    },
+    {
+      "id": "compliance-officer",
+      "title": "Le compliance officer",
+      "start": 175,
+      "duration": 58,
+      "cues": [
+        [
+          0.4,
+          4.0,
+          "Reste la question qui compte le plus : qui fait tourner tout ça ?"
+        ],
+        [
+          4.4,
+          11.6,
+          "La loi ne l'impose pas en toutes lettres. Mais à notre taille, en partant de zéro, un compliance officer dédié est primordial."
+        ],
+        [
+          12.0,
+          15.4,
+          "Pas quelqu'un en plus de son travail. Quelqu'un dont c'est le poste."
+        ],
+        [
+          15.8,
+          19.8,
+          "Il sait où en est chaque dossier : complet, en attente, bloqué."
+        ],
+        [
+          20.2,
+          24.2,
+          "Il tient les dossiers à jour : revues, pièces périmées, ayants droit qui changent."
+        ],
+        [
+          24.6,
+          28.2,
+          "Il reçoit les alertes, les qualifie, les traite, et décide de l'escalade."
+        ],
+        [
+          28.6,
+          32.6,
+          "Il tranche : cas limites, refus, communication au MROS en cas de soupçon."
+        ],
+        [
+          33.0,
+          35.8,
+          "Il répond à l'OAR, à l'audit, aux autorités."
+        ],
+        [
+          36.2,
+          39.4,
+          "Et il forme l'équipe, puis vérifie que ça tient."
+        ],
+        [
+          39.6,
+          44.4,
+          "Sans personne à ce poste ? Les dossiers s'empilent, personne ne tranche, l'audit attend, les alertes dorment."
+        ],
+        [
+          44.8,
+          53.4,
+          "Trois options. Un associé en plus de son travail : ça ne tient pas. L'externe : utile pour démarrer, pas pour tout porter. Un compliance officer interne dédié : c'est notre recommandation."
+        ],
+        [
+          53.8,
+          57.6,
+          "Le détail dépendra de l'OAR : on validera avec lui et avec notre conseil."
+        ]
+      ]
+    },
+    {
+      "id": "logiciel",
+      "title": "Le logiciel",
+      "start": 233,
+      "duration": 50,
+      "cues": [
+        [
+          0.4,
+          4.8,
+          "Et il lui faut un outil. Nom de travail : Vigie."
+        ],
+        [
+          5.2,
+          9.6,
+          "Les collaborateurs ne font pas de compliance. Ils déposent. Le compliance officer valide, suit, maintient."
+        ],
+        [
+          10.2,
+          17.4,
+          "Le dossier client, d'abord. Chaque pièce et son état, le niveau de risque, l'historique des décisions."
+        ],
+        [
+          18.0,
+          26.4,
+          "Côté collaborateur, on glisse le document. Vigie reconnaît le type, signale ce qui manque ou a expiré, relance le client. Le collaborateur voit juste « transmis au compliance »."
+        ],
+        [
+          27.0,
+          35.4,
+          "Côté compliance officer, une file triée par risque. Valider, demander un complément, escalader. En cas de soupçon, un brouillon de communication MROS. La décision reste la sienne."
+        ],
+        [
+          36.0,
+          40.6,
+          "Le suivi : dossiers complets, revues en retard, formations, et un journal d'audit exportable pour l'OAR."
+        ],
+        [
+          41.0,
+          49.4,
+          "Une alerte arrive : correspondance possible avec une liste de sanctions. Il vérifie. Homonyme, date de naissance différente. Il documente, il clôt. C'est tracé."
+        ]
+      ]
+    },
+    {
+      "id": "fin",
+      "title": "Fin",
+      "start": 283,
+      "duration": 17,
+      "cues": [
+        [
+          0.4,
+          4.0,
+          "Trois choses à retenir. Les obligations de diligence s'appliquent depuis le 1er octobre."
+        ],
+        [
+          4.4,
+          7.6,
+          "La demande d'affiliation à un OAR, c'est pour le 1er décembre."
+        ],
+        [
+          8.0,
+          12.0,
+          "Et une décision à prendre maintenant : nommer un compliance officer dédié."
+        ],
+        [
+          12.6,
+          16.6,
+          "Ce n'est pas un avis juridique. On valide tout avec notre OAR et notre conseil."
+        ]
+      ]
+    }
+  ]
+}
