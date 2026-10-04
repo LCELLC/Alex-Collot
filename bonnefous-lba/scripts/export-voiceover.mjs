@@ -1,7 +1,11 @@
 // Génère voiceover.md et bonnefous-lba.srt depuis src/voiceover.json (même source que la vidéo).
 import fs from "node:fs";
 
-const { scenes } = JSON.parse(fs.readFileSync(new URL("../src/voiceover.json", import.meta.url), "utf8"));
+// Usage : node scripts/export-voiceover.mjs [source.json] [sortie.md] [sortie.srt]
+const root = new URL("../", import.meta.url);
+const [src = "src/voiceover.json", mdOut = "voiceover.md", srtOut = "bonnefous-lba.srt"] = process.argv.slice(2);
+const doc = JSON.parse(fs.readFileSync(new URL(src, root), "utf8"));
+const { scenes } = doc;
 
 const pad = (n, w = 2) => String(n).padStart(w, "0");
 const clock = (s) => `${Math.floor(s / 60)}:${pad(Math.floor(s % 60))}`;
@@ -81,7 +85,9 @@ for (const sc of scenes) {
 
 const total = scenes.reduce((s, x) => s + x.duration, 0);
 const words = scenes.flatMap((s) => s.cues.map((c) => c[2])).join(" ").split(/\s+/).length;
-let md = `# Voix off · LBA révisée, LTPM et compliance officer
+let md = doc.intro
+  ? `# ${doc.title}\n\n${doc.intro.replace("{duree}", clock(total)).replace("{mots}", String(words))}\n\n`
+  : `# Voix off · LBA révisée, LTPM et compliance officer
 
 Texte à lire par-dessus la vidéo (${clock(total)}, ${words} mots). Les timings sont ceux du montage : chaque réplique démarre au moment indiqué, la scène suivante commence à l'heure écrite dans son titre.
 
@@ -97,10 +103,10 @@ for (const sc of scenes) {
     md += `**${precise(sc.start + a)}**${rate > 3.4 ? " ⏱" : ""}  \n${text}\n\n`;
   }
 }
-md += `---\n\nGénéré depuis \`src/voiceover.json\` par \`npm run voiceover\`. Pour changer un texte ou un timing, modifier ce fichier JSON, puis relancer la commande et le rendu.\n`;
+md += `---\n\nGénéré depuis \`${src}\`. Pour changer un texte ou un timing, modifier ce fichier JSON, puis relancer la commande et le rendu.\n`;
 
-fs.writeFileSync(new URL("../voiceover.md", import.meta.url), md);
-fs.writeFileSync(new URL("../bonnefous-lba.srt", import.meta.url), srt);
-fs.mkdirSync(new URL("../out/", import.meta.url), { recursive: true });
-fs.writeFileSync(new URL("../out/bonnefous-lba.srt", import.meta.url), srt);
-console.log(`voiceover.md, bonnefous-lba.srt : ${n - 1} sous-titres, ${words} mots, ${clock(total)}`);
+fs.writeFileSync(new URL(mdOut, root), md);
+fs.writeFileSync(new URL(srtOut, root), srt);
+fs.mkdirSync(new URL("out/", root), { recursive: true });
+fs.writeFileSync(new URL(`out/${srtOut.split("/").pop()}`, root), srt);
+console.log(`${mdOut}, ${srtOut} : ${n - 1} sous-titres, ${words} mots, ${clock(total)}`);

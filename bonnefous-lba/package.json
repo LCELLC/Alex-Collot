@@ -8,7 +8,9 @@
     "build": "remotion render Main out/bonnefous-lba.mp4",
     "voiceover": "node scripts/export-voiceover.mjs",
     "still": "remotion still",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "build:candidature": "remotion render Candidature out/candidature-lucas.mp4",
+    "voiceover:candidature": "node scripts/export-voiceover.mjs src/candidature/script.json candidature/voiceover.md candidature/candidature-lucas.srt"
   },
   "dependencies": {
     "@fontsource-variable/geist-mono": "5.3.0",

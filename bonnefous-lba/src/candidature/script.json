@@ -1,0 +1,265 @@
+{
+  "title": "Voix off · candidature de Lucas au poste de compliance officer",
+  "scenes": [
+    {
+      "id": "accroche",
+      "title": "Accroche",
+      "start": 0,
+      "duration": 15,
+      "cues": [
+        [
+          0.4,
+          4.6,
+          "La LBA révisée est en vigueur depuis le 1er octobre. Le 1er décembre approche."
+        ],
+        [
+          5.0,
+          9.4,
+          "La question n'est plus de savoir si on s'en occupe. C'est de savoir qui."
+        ],
+        [
+          10.0,
+          14.4,
+          "Je suis candidat à ce poste. Compliance officer dédié, en CDI."
+        ]
+      ]
+    },
+    {
+      "id": "transparence",
+      "title": "Pourquoi le dire franchement",
+      "start": 15,
+      "duration": 15,
+      "cues": [
+        [
+          0.4,
+          5.0,
+          "Ma vidéo sur la LBA recommandait un compliance officer dédié. Je me propose pour le poste."
+        ],
+        [
+          5.4,
+          9.6,
+          "L'analyse tient, quel que soit celui qui occupe la fonction. Jugez-la sur les faits."
+        ],
+        [
+          10.0,
+          14.6,
+          "Le poste, pour rappel : dossiers, mises à jour, alertes, décisions, OAR et MROS, formation."
+        ]
+      ]
+    },
+    {
+      "id": "competences",
+      "title": "Ce que je sais faire",
+      "start": 30,
+      "duration": 26,
+      "cues": [
+        [
+          0.3,
+          4.9,
+          "Trois certifications du Basel Institute on Governance. D'abord, lutte contre le blanchiment et le financement du terrorisme."
+        ],
+        [
+          5.2,
+          8.0,
+          "L'analyse de SAR, pour qualifier une alerte."
+        ],
+        [
+          8.3,
+          10.8,
+          "L'origine des fonds, pour vérifier les pièces."
+        ],
+        [
+          11.1,
+          15.0,
+          "Une formation chez Bank of America en 2026, private banking et analyse de fonds."
+        ],
+        [
+          15.3,
+          17.3,
+          "Et un BBA, à Nova Southeastern."
+        ],
+        [
+          17.7,
+          25.6,
+          "Ce qui me manque : la pratique d'un OAR suisse, et celle d'une fiduciaire de cette taille. Ça s'apprend. Je compte aussi passer la certification ICAR."
+        ]
+      ]
+    },
+    {
+      "id": "maison",
+      "title": "Je connais déjà la maison",
+      "start": 56,
+      "duration": 18,
+      "cues": [
+        [
+          0.3,
+          3.8,
+          "J'ai déjà travaillé pour Bonnefous Partners, à l'administratif et à l'archivage."
+        ],
+        [
+          4.1,
+          8.6,
+          "Je connais les équipes, les outils et les clients. Pas de temps perdu à découvrir la maison."
+        ],
+        [
+          8.9,
+          12.6,
+          "Mais connaître l'équipe ne veut pas dire céder sur un dossier."
+        ],
+        [
+          12.9,
+          17.6,
+          "Le rôle, c'est aussi de dire non. À un collègue, ou à un bon client."
+        ]
+      ]
+    },
+    {
+      "id": "outils",
+      "title": "Les outils",
+      "start": 74,
+      "duration": 48,
+      "cues": [
+        [
+          0.3,
+          4.2,
+          "Deux outils. Le premier, vous l'avez vu dans la vidéo sur la LBA."
+        ],
+        [
+          4.5,
+          8.8,
+          "Un logiciel de suivi : dossiers, dépôts, file de validation, alertes."
+        ],
+        [
+          9.1,
+          16.0,
+          "Je le construis hors de mon temps de travail, sous accord écrit qui fixe à qui il appartient. Documenté, pour que d'autres puissent le maintenir."
+        ],
+        [
+          16.6,
+          21.0,
+          "Le second part d'un constat : des documents clients peuvent finir dans des outils cloud."
+        ],
+        [
+          21.3,
+          24.8,
+          "Avec un risque pour le secret professionnel et la protection des données."
+        ],
+        [
+          25.2,
+          30.4,
+          "Une IA sur une machine dans l'étude, avec des modèles open source. Les documents ne sortent pas."
+        ],
+        [
+          30.7,
+          34.0,
+          "Pour la comptabilité, la TVA, la fiscalité, le juridique, les RH."
+        ],
+        [
+          34.3,
+          37.6,
+          "Elle cite ses sources, et un humain vérifie la réponse."
+        ],
+        [
+          37.9,
+          41.6,
+          "Ce n'est pas un oracle. Elle ne vaudra pas toujours les meilleurs modèles cloud."
+        ],
+        [
+          42.0,
+          47.6,
+          "La machine, un Mac Studio, je la finance et la mets à disposition par accord écrit. Accès contrôlé, chiffrement, sauvegardes."
+        ]
+      ]
+    },
+    {
+      "id": "plan",
+      "title": "Les premiers mois",
+      "start": 122,
+      "duration": 20,
+      "cues": [
+        [
+          0.3,
+          5.0,
+          "Les premiers mois. D'ici le 1er décembre : choisir l'OAR et déposer la demande d'affiliation."
+        ],
+        [
+          5.3,
+          12.0,
+          "Ensuite : trier les mandats concernés parmi les 1 200 clients, écrire la directive et l'analyse des risques, former, préparer l'audit externe."
+        ],
+        [
+          12.3,
+          16.4,
+          "Je suivrai la formation attendue par l'OAR, sous la supervision d'un associé les premiers mois."
+        ],
+        [
+          16.7,
+          19.6,
+          "Le détail dépendra de l'OAR choisi."
+        ]
+      ]
+    },
+    {
+      "id": "cout",
+      "title": "Ce que coûte chaque option",
+      "start": 142,
+      "duration": 25,
+      "cues": [
+        [
+          0.3,
+          4.0,
+          "Ce poste est un coût réel. Ce n'est pas un détail."
+        ],
+        [
+          4.3,
+          9.4,
+          "Un mandat externe : facturé à l'heure, un périmètre qui grossit, et personne qui connaît vos clients."
+        ],
+        [
+          9.7,
+          13.4,
+          "Deux temps partiels : double charge salariale, et de la coordination en plus."
+        ],
+        [
+          13.7,
+          17.2,
+          "Un compliance officer interne : un coût fixe, prévisible, et un seul responsable."
+        ],
+        [
+          17.5,
+          22.4,
+          "Seul, ça crée une dépendance. D'où un suppléant parmi les associés, des procédures écrites, et l'externe en renfort."
+        ],
+        [
+          22.6,
+          24.8,
+          "L'audit externe annuel, lui, existe de toute façon."
+        ]
+      ]
+    },
+    {
+      "id": "cloture",
+      "title": "Clôture",
+      "start": 167,
+      "duration": 12,
+      "cues": [
+        [
+          0.3,
+          4.4,
+          "Ma proposition est simple : un poste de compliance officer dédié, en CDI."
+        ],
+        [
+          4.7,
+          9.0,
+          "Je viens avec une comparaison chiffrée détaillée, pour en parler en rendez-vous."
+        ],
+        [
+          9.4,
+          11.6,
+          "Merci. Lucas."
+        ]
+      ]
+    }
+  ],
+  "intro": "Texte à lire par Lucas ({duree}, {mots} mots). Chaque réplique démarre au temps indiqué ; les scènes s'enchaînent en coupe sèche.\n\nLecture : posée, sans vendre. On parle à des associés qui connaissent le métier. Laisser respirer après « Je suis candidat à ce poste. » et après « dire non » à la scène 4. Les répliques marquées ⏱ sont serrées : si besoin, couper un mot plutôt que d'accélérer.\n\nPrononciation : LBA « èl-bé-a », OAR « o-a-èr », MROS « èm-ross », SAR « èss-a-èr », ICAR « i-kar », BBA à l'anglaise. Les sous-titres sont dans `candidature/candidature-lucas.srt`."
+}

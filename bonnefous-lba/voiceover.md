@@ -185,4 +185,4 @@ Ce n'est pas un avis juridique. On valide tout avec notre OAR et notre conseil.
 
 ---
 
-Généré depuis `src/voiceover.json` par `npm run voiceover`. Pour changer un texte ou un timing, modifier ce fichier JSON, puis relancer la commande et le rendu.
+Généré depuis `src/voiceover.json`. Pour changer un texte ou un timing, modifier ce fichier JSON, puis relancer la commande et le rendu.

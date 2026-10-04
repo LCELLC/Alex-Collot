@@ -1,20 +1,18 @@
 import React from "react";
 import { AbsoluteFill, Sequence } from "remotion";
-import { linearTiming, TransitionSeries } from "@remotion/transitions";
-import { fade } from "@remotion/transitions/fade";
+import { TransitionSeries } from "@remotion/transitions";
 import { sec } from "../lib/theme";
 import { C1Hook } from "./C1Hook";
 import { C2Why } from "./C2Why";
 
-const D = 15;
 
 // Les scènes 1 et 2 à leur vrai rythme (30 s).
 export const Opening: React.FC = () => (
   <TransitionSeries>
-    <TransitionSeries.Sequence durationInFrames={sec(15) + D}>
+    <TransitionSeries.Sequence durationInFrames={sec(15)}>
       <C1Hook />
     </TransitionSeries.Sequence>
-    <TransitionSeries.Transition presentation={fade()} timing={linearTiming({ durationInFrames: D })} />
+    {/* coupe sèche */}
     <TransitionSeries.Sequence durationInFrames={sec(15)}>
       <C2Why />
     </TransitionSeries.Sequence>

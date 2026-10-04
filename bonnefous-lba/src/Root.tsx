@@ -14,6 +14,7 @@ import { S8Software } from "./scenes/S8Software";
 import { S9End } from "./scenes/S9End";
 import script from "./voiceover.json";
 import { Opening, OpeningTeaser } from "./candidature/Opening";
+import { Candidature, CANDIDATURE_FRAMES } from "./candidature/Candidature";
 
 const withFonts = <P extends object>(C: React.FC<P>): React.FC<P> => {
   const Wrapped: React.FC<P> = (props) => {
@@ -41,6 +42,7 @@ const singles: [string, React.FC<MainProps>][] = [
 export const RemotionRoot: React.FC = () => (
   <>
     <Composition id="Main" component={withFonts(Main)} durationInFrames={TOTAL_FRAMES} fps={30} width={1920} height={1080} defaultProps={defaultProps} />
+    <Composition id="Candidature" component={withFonts(Candidature)} durationInFrames={CANDIDATURE_FRAMES} fps={30} width={1920} height={1080} />
     <Composition id="Candidature-ouverture" component={withFonts(Opening)} durationInFrames={900} fps={30} width={1920} height={1080} />
     <Composition id="Candidature-apercu-10s" component={withFonts(OpeningTeaser)} durationInFrames={300} fps={30} width={1920} height={1080} />
     {singles.map(([id, C], i) => (
